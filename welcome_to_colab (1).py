@@ -7,7 +7,7 @@ Original file is located at
     https://colab.research.google.com/notebooks/intro.ipynb
 """
 
-!pip install streamlit
+
 import streamlit as st
 
 def calculate_bmi(weight_kg, height_cm):
